@@ -1,0 +1,23 @@
+# Render.com blueprint — deploy backend (Docker) + frontend (static) in one click.
+services:
+  - type: web
+    name: skin-lesion-api
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: ./backend
+    envVars:
+      - key: DEVICE
+        value: cpu
+      - key: ALLOWED_ORIGINS
+        value: https://skin-lesion-frontend.onrender.com
+      - key: MODEL_URL
+        sync: false   # set to a release-asset URL for best_resnet50.pth
+
+  - type: web
+    name: skin-lesion-frontend
+    runtime: static
+    buildCommand: cd frontend && npm ci && npm run build
+    staticPublishPath: ./frontend/dist
+    envVars:
+      - key: VITE_API_URL
+        value: https://skin-lesion-api.onrender.com
