@@ -27,14 +27,24 @@
 A modern, responsive interface with dark mode, drag-and-drop upload, animated
 confidence visualization, and clear AI explanations.
 
+### Prediction result
+![Prediction result: confidence ring, probability chart, and explanation](docs/prediction.png)
+
 ### Landing
 ![DermaScan AI landing page](docs/landing.png)
 
-### Analyze — upload & predict
-![Analyze page with drag-and-drop uploader](docs/analyze.png)
-
 ### Model details
 ![Model details page](docs/model.png)
+
+### API documentation (Swagger UI)
+![FastAPI interactive API docs](docs/api-docs.png)
+
+<table>
+  <tr>
+    <td align="center"><b>Upload page</b><br><img src="docs/analyze.png" width="440"/></td>
+    <td align="center"><b>Mobile view</b><br><img src="docs/mobile.png" width="210"/></td>
+  </tr>
+</table>
 
 ## ✨ Features
 
