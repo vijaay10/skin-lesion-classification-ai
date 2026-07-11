@@ -24,11 +24,11 @@
 
 ## 📸 Screenshots
 
-> Replace with real screenshots after running the app (`docs/*.png`).
+> Placeholder previews below — replace with real captures (see [docs/README.md](docs/README.md)).
 
 | Landing | Analyze | Model Details |
 |---|---|---|
-| ![Landing](docs/landing.png) | ![Analyze](docs/analyze.png) | ![Model](docs/model.png) |
+| ![Landing](docs/landing.svg) | ![Analyze](docs/analyze.svg) | ![Model](docs/model.svg) |
 
 ## ✨ Features
 
