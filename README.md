@@ -24,11 +24,17 @@
 
 ## 📸 Screenshots
 
-> Placeholder previews below — replace with real captures (see [docs/README.md](docs/README.md)).
+A modern, responsive interface with dark mode, drag-and-drop upload, animated
+confidence visualization, and clear AI explanations.
 
-| Landing | Analyze | Model Details |
-|---|---|---|
-| ![Landing](docs/landing.svg) | ![Analyze](docs/analyze.svg) | ![Model](docs/model.svg) |
+### Landing
+![DermaScan AI landing page](docs/landing.png)
+
+### Analyze — upload & predict
+![Analyze page with drag-and-drop uploader](docs/analyze.png)
+
+### Model details
+![Model details page](docs/model.png)
 
 ## ✨ Features
 
