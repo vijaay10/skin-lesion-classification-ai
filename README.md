@@ -4,7 +4,7 @@
 
 **Production-grade full-stack app that classifies dermatoscopic skin-lesion images into 7 diagnostic categories using a fine-tuned ResNet-50.**
 
-[![CI](https://github.com/YOUR_GITHUB_USERNAME/skin-lesion-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR_GITHUB_USERNAME/skin-lesion-ai/actions/workflows/ci.yml)
+[![CI](https://github.com/vijaay10/skin-lesion-classification-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/vijaay10/skin-lesion-classification-ai/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/Python-3.11-blue)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.110-009688)
 ![PyTorch](https://img.shields.io/badge/PyTorch-2.2%2B-ee4c2c)
@@ -228,6 +228,11 @@ All of the above run in CI on every push ([workflow](.github/workflows/ci.yml)).
 
 PRs welcome! See [CONTRIBUTING.md](CONTRIBUTING.md), [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md),
 and [SECURITY.md](SECURITY.md). Changes are tracked in [CHANGELOG.md](CHANGELOG.md).
+
+## 👤 Author
+
+**Vijaay Senthil Kumar**
+[GitHub @vijaay10](https://github.com/vijaay10)
 
 ## 📄 License
 
