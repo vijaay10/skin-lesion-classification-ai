@@ -1,0 +1,29 @@
+[project]
+name = "skin-lesion-ai-backend"
+version = "1.0.0"
+description = "FastAPI inference service for the DermaScan AI skin-lesion classifier."
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "C4"]
+# B008: FastAPI uses `File(...)` / `Depends(...)` as default args by design.
+ignore = ["B008"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["E402"]
+
+[tool.black]
+line-length = 100
+target-version = ["py310"]
+
+[tool.isort]
+profile = "black"
+line_length = 100
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
